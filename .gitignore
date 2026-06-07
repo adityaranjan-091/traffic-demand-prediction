@@ -13,6 +13,3 @@ venv/
 # VS Code settings
 .vscode/
 
-# Data outputs
-data/output/
-
